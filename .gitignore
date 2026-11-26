@@ -1,0 +1,13 @@
+# Archivos pesados del dataset (>100 MB no permitidos en GitHub)
+games.csv
+games.json
+archive.zip
+
+# Archivos temporales y entornos locales
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
